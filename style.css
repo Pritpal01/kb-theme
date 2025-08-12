@@ -1,0 +1,11 @@
+/*
+Theme Name: KB Theme
+Author: Pritpal Singh
+Description: Custom theme for Knowledge Base
+Version: 1.0
+*/
+body{font-family:Arial,Helvetica,sans-serif;color:#222;margin:0;padding:0}
+.container{max-width:900px;margin:30px auto;padding:0 16px}
+.kb-search{margin-bottom:20px}
+.kb-item{border-bottom:1px solid #eee;padding:10px 0}
+.kb-success{background:#e6ffed;border:1px solid #bde7c7;padding:10px;margin-bottom:12px}
